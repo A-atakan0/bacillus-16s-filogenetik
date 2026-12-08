@@ -1,0 +1,14 @@
+# Conda environment for this analysis.
+# Versions taken from environment_list.txt (the environment used for the original run).
+# Create with: conda env create -f environment.yml
+name: bacillus-16s
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - biopython=1.88
+  - matplotlib=3.10
+  - numpy=2.2
+  - mafft=7.525
+  - iqtree=3.1.3
